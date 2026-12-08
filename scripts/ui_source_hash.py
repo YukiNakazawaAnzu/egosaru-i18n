@@ -8,10 +8,12 @@
 application/language/ui/_source_hash.json = {language: {key: first 8 hex of sha1(ja value)}}.
 validate_ui_lang.py reports stale keys as warnings (pricing.* and limit.* as errors).
 """
+import contextlib
 import hashlib
 import json
 import os
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 UI = os.environ.get('EGOSARU_UI_DIR') or os.path.join(HERE, '..', 'application', 'language', 'ui')
@@ -36,8 +38,37 @@ def stale(stored, cur):
     return {code: sorted(k for k, h in cur.items() if keys.get(k) != h) for code, keys in stored.items()}
 
 
+@contextlib.contextmanager
+def locked():
+    """Several translators may record at once: serialise the read-modify-write of _source_hash.json."""
+    lock = PATH + '.lock'
+    for _ in range(600):
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            break
+        except FileExistsError:
+            if time.time() - os.path.getmtime(lock) > 60:   # left behind by a crashed run
+                os.remove(lock)
+            time.sleep(0.1)
+    else:
+        sys.exit('could not lock ' + lock)
+    try:
+        yield
+    finally:
+        os.close(fd)
+        os.remove(lock)
+
+
 def main():
     args = sys.argv[1:]
+    if args == ['--stale']:
+        record(args)
+        return
+    with locked():
+        record(args)
+
+
+def record(args):
     cur = ja_hashes()
     data = load()
     if args == ['--stale']:

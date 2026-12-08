@@ -1,0 +1,19 @@
+{
+ "suggest": "sugestões de busca",
+ "keyword": "palavra-chave",
+ "expand": "expansão",
+ "related": "palavras-chave relacionadas",
+ "new_keyword": "nova palavra-chave",
+ "cached": "já obtida (em cache)",
+ "api_key": "chave de API",
+ "free": "grátis",
+ "negation_volume": "A Egosaru não mostra o volume de busca.",
+ "password": "senha",
+ "sign_in": "entrar",
+ "sign_up": "cadastrar-se",
+ "account": "conta",
+ "plan": "plano",
+ "subscription": "assinatura",
+ "dashboard": "painel",
+ "time_zone": "fuso horário"
+}

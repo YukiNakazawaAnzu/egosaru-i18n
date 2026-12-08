@@ -7,5 +7,13 @@
  "cached": "ஏற்கெனவே பெறப்பட்டது (கேஷ்)",
  "api_key": "API விசை",
  "free": "இலவசம்",
- "negation_volume": "Egosaru தேடல் அளவைக் (search volume) காட்டாது."
+ "negation_volume": "Egosaru தேடல் அளவைக் (search volume) காட்டாது.",
+ "password": "கடவுச்சொல்",
+ "sign_in": "உள்நுழை",
+ "sign_up": "பதிவுசெய்",
+ "account": "கணக்கு",
+ "plan": "திட்டம்",
+ "subscription": "சந்தா (மாதாந்திரக் கட்டணம்)",
+ "dashboard": "டாஷ்போர்டு",
+ "time_zone": "நேர மண்டலம்"
 }

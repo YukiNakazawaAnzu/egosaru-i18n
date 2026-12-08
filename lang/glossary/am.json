@@ -7,5 +7,13 @@
  "cached": "ቀድሞ የተገኘ (ካሽ)",
  "api_key": "API ቁልፍ",
  "free": "ነፃ",
- "negation_volume": "Egosaru የፍለጋ መጠንን አያሳይም።"
+ "negation_volume": "Egosaru የፍለጋ መጠንን አያሳይም።",
+ "password": "የይለፍ ቃል",
+ "sign_in": "ይግቡ",
+ "sign_up": "ይመዝገቡ",
+ "account": "መለያ",
+ "plan": "ዕቅድ",
+ "subscription": "የደንበኝነት ምዝገባ (ወርሃዊ ክፍያ)",
+ "dashboard": "ዳሽቦርድ",
+ "time_zone": "የሰዓት ሰቅ"
 }

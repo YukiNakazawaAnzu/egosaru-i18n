@@ -1,0 +1,19 @@
+{
+ "suggest": "saran pencarian",
+ "keyword": "kata kunci",
+ "expand": "perluasan",
+ "related": "kata kunci terkait",
+ "new_keyword": "kata kunci baru",
+ "cached": "sudah diambil (di-cache)",
+ "api_key": "kunci API",
+ "free": "gratis",
+ "negation_volume": "Egosaru tidak menampilkan volume pencarian.",
+ "password": "kata sandi",
+ "sign_in": "masuk",
+ "sign_up": "daftar",
+ "account": "akun",
+ "plan": "paket",
+ "subscription": "langganan berbayar bulanan",
+ "dashboard": "dasbor",
+ "time_zone": "zona waktu"
+}

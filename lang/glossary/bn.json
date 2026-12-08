@@ -7,5 +7,13 @@
  "cached": "আগেই সংগৃহীত (ক্যাশ)",
  "api_key": "API কী",
  "free": "বিনামূল্যে",
- "negation_volume": "Egosaru সার্চ ভলিউম দেখায় না।"
+ "negation_volume": "Egosaru সার্চ ভলিউম দেখায় না।",
+ "password": "পাসওয়ার্ড",
+ "sign_in": "লগ ইন",
+ "sign_up": "রেজিস্টার করুন",
+ "account": "অ্যাকাউন্ট",
+ "plan": "প্ল্যান",
+ "subscription": "সাবস্ক্রিপশন (মাসিক পেমেন্ট)",
+ "dashboard": "ড্যাশবোর্ড",
+ "time_zone": "টাইম জোন"
 }

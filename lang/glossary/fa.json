@@ -7,5 +7,13 @@
  "cached": "قبلاً دریافت‌شده (در کش)",
  "api_key": "کلید API",
  "free": "رایگان",
- "negation_volume": "Egosaru حجم جست‌وجو را نشان نمی‌دهد."
+ "negation_volume": "Egosaru حجم جست‌وجو را نشان نمی‌دهد.",
+ "password": "رمز عبور",
+ "sign_in": "ورود",
+ "sign_up": "ثبت‌نام",
+ "account": "حساب کاربری",
+ "plan": "پلن",
+ "subscription": "اشتراک",
+ "dashboard": "داشبورد",
+ "time_zone": "منطقه زمانی"
 }

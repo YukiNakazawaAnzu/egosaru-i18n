@@ -1,0 +1,19 @@
+{
+ "suggest": "sugestie (podpowiedzi wyszukiwarki)",
+ "keyword": "słowo kluczowe",
+ "expand": "rozwinięcie",
+ "related": "powiązane słowa kluczowe",
+ "new_keyword": "nowe słowo kluczowe",
+ "cached": "już pobrane (w pamięci podręcznej)",
+ "api_key": "klucz API",
+ "free": "za darmo",
+ "negation_volume": "Egosaru nie pokazuje liczby wyszukiwań.",
+ "password": "hasło",
+ "sign_in": "zaloguj się",
+ "sign_up": "załóż konto",
+ "account": "konto",
+ "plan": "plan",
+ "subscription": "subskrypcja",
+ "dashboard": "panel",
+ "time_zone": "strefa czasowa"
+}

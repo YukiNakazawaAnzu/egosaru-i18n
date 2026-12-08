@@ -7,5 +7,13 @@
  "cached": "artıq alınmış (keşdə)",
  "api_key": "API açarı",
  "free": "pulsuz",
- "negation_volume": "Egosaru axtarış həcmini göstərmir."
+ "negation_volume": "Egosaru axtarış həcmini göstərmir.",
+ "password": "şifrə",
+ "sign_in": "daxil olmaq",
+ "sign_up": "qeydiyyatdan keçmək",
+ "account": "hesab",
+ "plan": "tarif",
+ "subscription": "abunəlik",
+ "dashboard": "idarə paneli",
+ "time_zone": "saat qurşağı"
 }

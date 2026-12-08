@@ -7,5 +7,13 @@
  "cached": "כבר נשלפה (במטמון)",
  "api_key": "מפתח API",
  "free": "חינם",
- "negation_volume": "Egosaru אינו מציג נפח חיפוש."
+ "negation_volume": "Egosaru אינו מציג נפח חיפוש.",
+ "password": "סיסמה",
+ "sign_in": "התחברות",
+ "sign_up": "הרשמה",
+ "account": "חשבון",
+ "plan": "תוכנית",
+ "subscription": "מנוי",
+ "dashboard": "לוח בקרה",
+ "time_zone": "אזור זמן"
 }

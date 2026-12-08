@@ -7,5 +7,13 @@
  "cached": "sudah diambil (dalam cache)",
  "api_key": "kunci API",
  "free": "percuma",
- "negation_volume": "Egosaru tidak memaparkan volum carian."
+ "negation_volume": "Egosaru tidak memaparkan volum carian.",
+ "password": "kata laluan",
+ "sign_in": "log masuk",
+ "sign_up": "daftar akaun",
+ "account": "akaun",
+ "plan": "pelan",
+ "subscription": "langganan (bayaran bulanan)",
+ "dashboard": "papan pemuka",
+ "time_zone": "zon waktu"
 }

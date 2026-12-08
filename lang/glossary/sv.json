@@ -7,5 +7,13 @@
  "cached": "redan hämtat (cachat)",
  "api_key": "API-nyckel",
  "free": "gratis",
- "negation_volume": "Egosaru visar inte sökvolym."
+ "negation_volume": "Egosaru visar inte sökvolym.",
+ "password": "lösenord",
+ "sign_in": "logga in",
+ "sign_up": "registrera dig",
+ "account": "konto",
+ "plan": "plan",
+ "subscription": "prenumeration",
+ "dashboard": "översikt",
+ "time_zone": "tidszon"
 }

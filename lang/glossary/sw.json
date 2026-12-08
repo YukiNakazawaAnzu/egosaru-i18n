@@ -7,5 +7,13 @@
  "cached": "tayari limepatikana (liko kwenye akiba)",
  "api_key": "ufunguo wa API",
  "free": "bila malipo",
- "negation_volume": "Egosaru haionyeshi idadi ya utafutaji."
+ "negation_volume": "Egosaru haionyeshi idadi ya utafutaji.",
+ "password": "nenosiri",
+ "sign_in": "ingia",
+ "sign_up": "jisajili",
+ "account": "akaunti",
+ "plan": "mpango",
+ "subscription": "usajili wa kulipia (kila mwezi)",
+ "dashboard": "dashibodi",
+ "time_zone": "saa za eneo"
 }

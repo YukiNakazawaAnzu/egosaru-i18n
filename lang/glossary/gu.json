@@ -7,5 +7,13 @@
  "cached": "પહેલેથી મેળવેલા (કૅશ)",
  "api_key": "API કી",
  "free": "મફત",
- "negation_volume": "Egosaru સર્ચ વૉલ્યુમ બતાવતું નથી."
+ "negation_volume": "Egosaru સર્ચ વૉલ્યુમ બતાવતું નથી.",
+ "password": "પાસવર્ડ",
+ "sign_in": "લૉગ ઇન",
+ "sign_up": "નોંધણી",
+ "account": "એકાઉન્ટ",
+ "plan": "પ્લાન",
+ "subscription": "સબ્સ્ક્રિપ્શન (માસિક ચુકવણી)",
+ "dashboard": "ડૅશબોર્ડ",
+ "time_zone": "ટાઇમ ઝોન"
 }

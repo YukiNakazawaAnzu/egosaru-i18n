@@ -7,5 +7,13 @@
  "cached": "nakuha na (naka-cache)",
  "api_key": "API key",
  "free": "libre",
- "negation_volume": "Hindi ipinapakita ng Egosaru ang search volume."
+ "negation_volume": "Hindi ipinapakita ng Egosaru ang search volume.",
+ "password": "password",
+ "sign_in": "mag-log in",
+ "sign_up": "mag-sign up",
+ "account": "account",
+ "plan": "plano",
+ "subscription": "subscription",
+ "dashboard": "dashboard",
+ "time_zone": "time zone"
 }

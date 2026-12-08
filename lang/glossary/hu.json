@@ -7,5 +7,13 @@
  "cached": "már lekért (gyorsítótárban)",
  "api_key": "API-kulcs",
  "free": "ingyenes",
- "negation_volume": "Az Egosaru nem jelenít meg keresési volument."
+ "negation_volume": "Az Egosaru nem jelenít meg keresési volument.",
+ "password": "jelszó",
+ "sign_in": "bejelentkezés",
+ "sign_up": "regisztráció",
+ "account": "fiók",
+ "plan": "csomag",
+ "subscription": "előfizetés",
+ "dashboard": "irányítópult",
+ "time_zone": "időzóna"
 }

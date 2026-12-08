@@ -1,0 +1,19 @@
+{
+ "suggest": "सुझाव",
+ "keyword": "कीवर्ड",
+ "expand": "विस्तार",
+ "related": "संबंधित कीवर्ड",
+ "new_keyword": "नया कीवर्ड",
+ "cached": "पहले से कैश किया गया",
+ "api_key": "API कुंजी",
+ "free": "मुफ़्त",
+ "negation_volume": "Egosaru सर्च वॉल्यूम नहीं दिखाता।",
+ "password": "पासवर्ड",
+ "sign_in": "लॉग इन",
+ "sign_up": "रजिस्टर करें",
+ "account": "अकाउंट",
+ "plan": "प्लान",
+ "subscription": "सब्सक्रिप्शन (मासिक भुगतान)",
+ "dashboard": "डैशबोर्ड",
+ "time_zone": "टाइम ज़ोन"
+}

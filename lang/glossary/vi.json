@@ -1,0 +1,19 @@
+{
+ "suggest": "gợi ý tìm kiếm",
+ "keyword": "từ khóa",
+ "expand": "mở rộng",
+ "related": "từ khóa liên quan",
+ "new_keyword": "từ khóa mới",
+ "cached": "đã lấy (lưu bộ nhớ đệm)",
+ "api_key": "khóa API",
+ "free": "miễn phí",
+ "negation_volume": "Egosaru không hiển thị lượng tìm kiếm.",
+ "password": "mật khẩu",
+ "sign_in": "đăng nhập",
+ "sign_up": "đăng ký",
+ "account": "tài khoản",
+ "plan": "gói",
+ "subscription": "gói thuê bao (thanh toán định kỳ)",
+ "dashboard": "bảng điều khiển",
+ "time_zone": "múi giờ"
+}

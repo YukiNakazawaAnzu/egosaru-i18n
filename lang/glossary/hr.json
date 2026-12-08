@@ -7,5 +7,13 @@
  "cached": "već dohvaćeno (u predmemoriji)",
  "api_key": "API ključ",
  "free": "besplatno",
- "negation_volume": "Egosaru ne prikazuje volumen pretraživanja."
+ "negation_volume": "Egosaru ne prikazuje volumen pretraživanja.",
+ "password": "lozinka",
+ "sign_in": "prijava",
+ "sign_up": "registracija",
+ "account": "korisnički račun",
+ "plan": "paket",
+ "subscription": "pretplata",
+ "dashboard": "nadzorna ploča",
+ "time_zone": "vremenska zona"
 }

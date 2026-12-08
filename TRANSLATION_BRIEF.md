@@ -53,6 +53,30 @@ language uses for each concept below, then use exactly those words in the dictio
 | `api_key` | API key |
 | `free` | free of charge (not "free trial") |
 | `negation_volume` | the sentence "Egosaru does not show search volume" in your language (the negation must survive) |
+| `password` | password (sign-in) |
+| `sign_in` | to sign in / log in (button and title) |
+| `sign_up` | to sign up / create an account |
+| `account` | the member's account |
+| `plan` | API plan (Free, Starter ...) |
+| `subscription` | a paid monthly subscription |
+| `dashboard` | the member's dashboard screen |
+| `time_zone` | time zone |
+
+## Member screens, sign-in and emails (`auth.*`, `member.*`, `profile.*`, `apikey.*`, `checkout.*`, `notice.*`, `cheering.*`, `faq.*`, `mail.*`)
+These are the screens a signed-in member uses (sign-in, sign-up, password reset, profile, API key, checkout) and the two emails
+the site sends (sign-up confirmation, password reset).
+- Accuracy first. Sign-in, security and billing texts must say exactly what the Japanese says: do not soften or drop warnings
+  ("the key is shown only on this screen", "the current key stops working immediately", "the link is valid for {hours} hours").
+- Buttons and menu items are short (1–3 words where the language allows). Use the glossary words for password, sign in, sign up,
+  account, plan, subscription, dashboard and time zone everywhere, also in the emails.
+- Use the register of your language from the list below (formal where it says so); emails use the same register, with the
+  greeting your language normally uses in a service email (`mail.greeting` holds the name: "Hi {name}," / "{name} 様" / "Уважаемый(-ая) {name}," ...).
+- `mail.*subject*` stays under 80 characters and keeps `[{site}]` at the start.
+- `*.toast_*` and `apikey.confirm_regenerate` are shown by JavaScript: one line, no line breaks.
+- Never put real email addresses, API keys (`gsk_...`) or internal URLs in any text (this dictionary is public).
+- `cheering.*` prices: `{price}` is the yen amount already formatted for the page ("¥10,000"); keep "(excluding tax)" if the Japanese has it.
+- Admin texts (`admin.*`, operators only): short, precise business words; do not paraphrase. Fixed class names (`human`, `crawler`,
+  `ai_search` ...) follow the glossary.
 
 ## Register per language
 ru: formal "вы". uk: "ви", real Ukrainian (no Russian calques). zh: Simplified Chinese, mainland vocabulary. zh-tw: Traditional Chinese, Taiwan vocabulary.

@@ -7,5 +7,13 @@
  "cached": "бұрын алынған (кэште)",
  "api_key": "API кілті",
  "free": "тегін",
- "negation_volume": "Egosaru іздеу көлемін көрсетпейді."
+ "negation_volume": "Egosaru іздеу көлемін көрсетпейді.",
+ "password": "құпиясөз",
+ "sign_in": "кіру",
+ "sign_up": "тіркелу",
+ "account": "аккаунт",
+ "plan": "тариф",
+ "subscription": "жазылым",
+ "dashboard": "басқару тақтасы",
+ "time_zone": "уақыт белдеуі"
 }

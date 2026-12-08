@@ -1,0 +1,19 @@
+{
+ "suggest": "suggestions de recherche",
+ "keyword": "mot-clé",
+ "expand": "expansion",
+ "related": "mots-clés associés",
+ "new_keyword": "nouveau mot-clé",
+ "cached": "déjà récupéré (en cache)",
+ "api_key": "clé API",
+ "free": "gratuit",
+ "negation_volume": "Egosaru n’affiche pas le volume de recherche.",
+ "password": "mot de passe",
+ "sign_in": "se connecter",
+ "sign_up": "créer un compte",
+ "account": "compte",
+ "plan": "offre",
+ "subscription": "abonnement",
+ "dashboard": "tableau de bord",
+ "time_zone": "fuseau horaire"
+}

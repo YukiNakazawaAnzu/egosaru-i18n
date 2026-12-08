@@ -7,5 +7,13 @@
  "cached": "پہلے سے حاصل شدہ (کیش)",
  "api_key": "API کلید",
  "free": "مفت",
- "negation_volume": "Egosaru سرچ والیوم نہیں دکھاتا۔"
+ "negation_volume": "Egosaru سرچ والیوم نہیں دکھاتا۔",
+ "password": "پاس ورڈ",
+ "sign_in": "لاگ ان",
+ "sign_up": "رجسٹریشن",
+ "account": "اکاؤنٹ",
+ "plan": "پلان",
+ "subscription": "سبسکرپشن",
+ "dashboard": "ڈیش بورڈ",
+ "time_zone": "ٹائم زون"
 }

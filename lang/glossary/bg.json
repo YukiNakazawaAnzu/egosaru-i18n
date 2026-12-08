@@ -7,5 +7,13 @@
  "cached": "вече извлечена (в кеша)",
  "api_key": "API ключ",
  "free": "безплатно",
- "negation_volume": "Egosaru не показва обема на търсене."
+ "negation_volume": "Egosaru не показва обема на търсене.",
+ "password": "парола",
+ "sign_in": "вход",
+ "sign_up": "регистрация",
+ "account": "акаунт",
+ "plan": "план",
+ "subscription": "абонамент",
+ "dashboard": "табло",
+ "time_zone": "часова зона"
 }

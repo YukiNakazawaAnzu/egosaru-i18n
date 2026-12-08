@@ -7,5 +7,13 @@
  "cached": "jo haettu (välimuistissa)",
  "api_key": "API-avain",
  "free": "ilmainen",
- "negation_volume": "Egosaru ei näytä hakumääriä."
+ "negation_volume": "Egosaru ei näytä hakumääriä.",
+ "password": "salasana",
+ "sign_in": "kirjaudu sisään",
+ "sign_up": "rekisteröidy",
+ "account": "tili",
+ "plan": "paketti",
+ "subscription": "kuukausitilaus",
+ "dashboard": "hallintapaneeli",
+ "time_zone": "aikavyöhyke"
 }

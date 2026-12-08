@@ -7,5 +7,13 @@
  "cached": "avval olingan (keshda)",
  "api_key": "API kaliti",
  "free": "bepul",
- "negation_volume": "Egosaru qidiruv hajmini koʻrsatmaydi."
+ "negation_volume": "Egosaru qidiruv hajmini koʻrsatmaydi.",
+ "password": "parol",
+ "sign_in": "kirish",
+ "sign_up": "roʻyxatdan oʻtish",
+ "account": "hisob",
+ "plan": "tarif",
+ "subscription": "obuna (oylik toʻlov)",
+ "dashboard": "boshqaruv paneli",
+ "time_zone": "vaqt mintaqasi"
 }

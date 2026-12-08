@@ -1,0 +1,19 @@
+{
+ "suggest": "arama önerileri",
+ "keyword": "anahtar kelime",
+ "expand": "genişletme",
+ "related": "ilgili anahtar kelimeler",
+ "new_keyword": "yeni anahtar kelime",
+ "cached": "önbellekte (daha önce alınmış)",
+ "api_key": "API anahtarı",
+ "free": "ücretsiz",
+ "negation_volume": "Egosaru arama hacmini göstermez.",
+ "password": "şifre",
+ "sign_in": "giriş yap",
+ "sign_up": "üye ol",
+ "account": "hesap",
+ "plan": "plan",
+ "subscription": "abonelik",
+ "dashboard": "kontrol paneli",
+ "time_zone": "saat dilimi"
+}

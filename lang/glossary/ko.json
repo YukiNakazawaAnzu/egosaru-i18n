@@ -1,0 +1,19 @@
+{
+ "suggest": "자동완성 검색어",
+ "keyword": "키워드",
+ "expand": "확장",
+ "related": "연관 키워드",
+ "new_keyword": "신규 키워드",
+ "cached": "이미 수집됨(캐시)",
+ "api_key": "API 키",
+ "free": "무료",
+ "negation_volume": "Egosaru는 검색량을 표시하지 않습니다.",
+ "password": "비밀번호",
+ "sign_in": "로그인",
+ "sign_up": "회원가입",
+ "account": "계정",
+ "plan": "요금제",
+ "subscription": "구독(정기 결제)",
+ "dashboard": "대시보드",
+ "time_zone": "시간대"
+}

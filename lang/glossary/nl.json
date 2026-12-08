@@ -1,0 +1,19 @@
+{
+ "suggest": "suggesties",
+ "keyword": "zoekwoord",
+ "expand": "uitbreiding",
+ "related": "gerelateerde zoekwoorden",
+ "new_keyword": "nieuw zoekwoord",
+ "cached": "al opgehaald (in de cache)",
+ "api_key": "API-sleutel",
+ "free": "gratis",
+ "negation_volume": "Egosaru toont geen zoekvolume.",
+ "password": "wachtwoord",
+ "sign_in": "Inloggen",
+ "sign_up": "Registreren",
+ "account": "account",
+ "plan": "abonnement",
+ "subscription": "betaald abonnement (maandelijks)",
+ "dashboard": "dashboard",
+ "time_zone": "tijdzone"
+}

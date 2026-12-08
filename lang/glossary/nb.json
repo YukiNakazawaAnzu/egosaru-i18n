@@ -7,5 +7,13 @@
  "cached": "allerede hentet (hurtigbufret)",
  "api_key": "API-nøkkel",
  "free": "gratis",
- "negation_volume": "Egosaru viser ikke søkevolum."
+ "negation_volume": "Egosaru viser ikke søkevolum.",
+ "password": "passord",
+ "sign_in": "logg inn",
+ "sign_up": "opprett konto",
+ "account": "konto",
+ "plan": "plan",
+ "subscription": "abonnement",
+ "dashboard": "kontrollpanel",
+ "time_zone": "tidssone"
 }

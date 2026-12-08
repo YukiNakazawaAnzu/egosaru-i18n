@@ -82,6 +82,40 @@ def script_checks(code, dst):
     return errs
 
 
+# Sign-in, billing and email texts: an outdated translation is an error, not a warning (requirements v0.2 §6.3).
+STRICT_STALE = ('pricing.', 'limit.', 'auth.', 'mail.', 'apikey.', 'checkout.')
+# Strings handed to JavaScript (toasts, confirm dialog): one line only.
+JS_KEYS = re.compile(r'(^|\.)toast_|^apikey\.confirm_regenerate$')
+# This dictionary is public (egosaru-i18n): no API keys, email addresses or internal paths in any text.
+SECRET = re.compile(r'gsk_[A-Za-z0-9]|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|/(?:virtual|home|etc|var)/|/suggest/(?!admin/)[a-z_]+/')
+
+
+def member_checks(src, dst):
+    errs = []
+    for k, v in dst.items():
+        for s in (v if isinstance(v, list) else [v]):
+            if not isinstance(s, str):
+                continue
+            if JS_KEYS.search(k) and ('\n' in s or '\r' in s):
+                errs.append('line break in a JavaScript text: ' + k)
+            if SECRET.search(s):
+                errs.append('looks like an API key, email address or internal path: ' + k)
+            if re.search(r'mail\.[a-z_]*subject', k) and len(s) > 80:
+                errs.append('mail subject longer than 80 characters: ' + k)
+    return errs
+
+
+def length_warnings(src, dst):
+    # Japanese is dense: measure against the longer of the Japanese and English labels.
+    en = json.load(open(os.path.join(UI, 'en.json'), encoding='utf-8'))
+    out = []
+    for k, v in src.items():
+        ref = max(len(v) if isinstance(v, str) else 0, len(en.get(k, '')) if isinstance(en.get(k), str) else 0, 4)
+        if re.search(r'\.[a-z_]*btn', k) and isinstance(v, str) and isinstance(dst.get(k), str) and len(dst[k]) > 3 * ref:
+            out.append('button text more than 3x the source length: ' + k)
+    return out
+
+
 def check(code, src, dst):
     errs = []
     for k, v in src.items():
@@ -143,13 +177,17 @@ def main():
             continue
         errs = check(code, src, dst)
         old = stale.get(code, [])
-        errs += ['stale (Japanese changed since translated): ' + k for k in old if k.startswith(('pricing.', 'limit.'))]
-        warn = [k for k in old if not k.startswith(('pricing.', 'limit.'))]
+        errs += ['stale (Japanese changed since translated): ' + k for k in old if k.startswith(STRICT_STALE)]
+        warn = [k for k in old if not k.startswith(STRICT_STALE)]
+        errs += member_checks(src, dst)
+        warn_len = length_warnings(src, dst)
         print('%-6s %s' % (code, 'ok (%d keys)' % len(dst) if not errs else '%d problems' % len(errs)))
         for e in errs[:40]:
             print('       ' + e)
         if warn:
             print('       warning: %d stale keys (python scripts/ui_source_hash.py --stale)' % len(warn))
+        for w in warn_len[:10]:
+            print('       warning: ' + w)
         bad += 1 if errs else 0
     sys.exit(1 if bad else 0)
 

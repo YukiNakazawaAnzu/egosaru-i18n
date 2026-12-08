@@ -7,5 +7,13 @@
  "cached": "पहिले नै प्राप्त (क्यास)",
  "api_key": "API की",
  "free": "निःशुल्क",
- "negation_volume": "Egosaru ले खोज भोल्युम देखाउँदैन।"
+ "negation_volume": "Egosaru ले खोज भोल्युम देखाउँदैन।",
+ "password": "पासवर्ड",
+ "sign_in": "लग इन",
+ "sign_up": "सदस्य दर्ता",
+ "account": "खाता",
+ "plan": "प्लान",
+ "subscription": "सब्स्क्रिप्सन (नियमित भुक्तानी)",
+ "dashboard": "ड्यासबोर्ड",
+ "time_zone": "समय क्षेत्र"
 }

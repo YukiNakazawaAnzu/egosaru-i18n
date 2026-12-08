@@ -1,0 +1,19 @@
+{
+ "suggest": "联想词",
+ "keyword": "关键词",
+ "expand": "扩展",
+ "related": "相关关键词",
+ "new_keyword": "新关键词",
+ "cached": "已获取（已缓存）",
+ "api_key": "API 密钥",
+ "free": "免费",
+ "negation_volume": "Egosaru 不显示搜索量。",
+ "password": "密码",
+ "sign_in": "登录",
+ "sign_up": "注册",
+ "account": "账号",
+ "plan": "方案",
+ "subscription": "订阅（定期付费）",
+ "dashboard": "控制台",
+ "time_zone": "时区"
+}

@@ -7,5 +7,13 @@
  "cached": "取得済み（キャッシュ）",
  "api_key": "API キー",
  "free": "無料",
- "negation_volume": "エゴサるは検索ボリュームを表示しません。"
+ "negation_volume": "エゴサるは検索ボリュームを表示しません。",
+ "password": "パスワード",
+ "sign_in": "ログイン",
+ "sign_up": "会員登録",
+ "account": "アカウント",
+ "plan": "プラン",
+ "subscription": "サブスクリプション（定期課金）",
+ "dashboard": "ダッシュボード",
+ "time_zone": "タイムゾーン"
 }

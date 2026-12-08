@@ -7,5 +7,13 @@
  "cached": "ja obtinguda (a la memòria cau)",
  "api_key": "clau d'API",
  "free": "gratuït",
- "negation_volume": "Egosaru no mostra el volum de cerques."
+ "negation_volume": "Egosaru no mostra el volum de cerques.",
+ "password": "contrasenya",
+ "sign_in": "iniciar sessió",
+ "sign_up": "registrar-se",
+ "account": "compte",
+ "plan": "pla",
+ "subscription": "subscripció",
+ "dashboard": "tauler",
+ "time_zone": "zona horària"
 }

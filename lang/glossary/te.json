@@ -7,5 +7,13 @@
  "cached": "ఇప్పటికే సేకరించినవి (కాష్)",
  "api_key": "API కీ",
  "free": "ఉచితం",
- "negation_volume": "Egosaru సెర్చ్ వాల్యూమ్‌ను చూపించదు."
+ "negation_volume": "Egosaru సెర్చ్ వాల్యూమ్‌ను చూపించదు.",
+ "password": "పాస్‌వర్డ్",
+ "sign_in": "లాగిన్",
+ "sign_up": "నమోదు",
+ "account": "ఖాతా",
+ "plan": "ప్లాన్",
+ "subscription": "సబ్‌స్క్రిప్షన్ (నెలవారీ చెల్లింపు)",
+ "dashboard": "డాష్‌బోర్డ్",
+ "time_zone": "టైమ్ జోన్"
 }

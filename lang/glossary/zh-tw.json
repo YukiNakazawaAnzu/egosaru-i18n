@@ -1,0 +1,19 @@
+{
+ "suggest": "建議搜尋",
+ "keyword": "關鍵字",
+ "expand": "展開",
+ "related": "相關關鍵字",
+ "new_keyword": "新關鍵字",
+ "cached": "已抓取（已快取）",
+ "api_key": "API 金鑰",
+ "free": "免費",
+ "negation_volume": "Egosaru 不會顯示搜尋量。",
+ "password": "密碼",
+ "sign_in": "登入",
+ "sign_up": "註冊會員",
+ "account": "帳號",
+ "plan": "方案",
+ "subscription": "訂閱（定期付款）",
+ "dashboard": "儀表板",
+ "time_zone": "時區"
+}

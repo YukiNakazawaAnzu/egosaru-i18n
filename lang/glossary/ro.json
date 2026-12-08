@@ -7,5 +7,13 @@
  "cached": "deja preluat (în cache)",
  "api_key": "cheie API",
  "free": "gratuit",
- "negation_volume": "Egosaru nu afișează volumul de căutări."
+ "negation_volume": "Egosaru nu afișează volumul de căutări.",
+ "password": "parolă",
+ "sign_in": "autentificare",
+ "sign_up": "înregistrare",
+ "account": "cont",
+ "plan": "plan",
+ "subscription": "abonament",
+ "dashboard": "panou de control",
+ "time_zone": "fus orar"
 }

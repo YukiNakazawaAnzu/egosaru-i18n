@@ -7,5 +7,13 @@
  "cached": "už stažené (v mezipaměti)",
  "api_key": "API klíč",
  "free": "zdarma",
- "negation_volume": "Egosaru nezobrazuje hledanost."
+ "negation_volume": "Egosaru nezobrazuje hledanost.",
+ "password": "heslo",
+ "sign_in": "přihlásit se",
+ "sign_up": "registrace",
+ "account": "účet",
+ "plan": "tarif",
+ "subscription": "předplatné",
+ "dashboard": "nástěnka",
+ "time_zone": "časové pásmo"
 }

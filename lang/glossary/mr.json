@@ -7,5 +7,13 @@
  "cached": "आधीच मिळवलेले (कॅशमध्ये)",
  "api_key": "API की",
  "free": "मोफत",
- "negation_volume": "Egosaru शोध व्हॉल्यूम दाखवत नाही."
+ "negation_volume": "Egosaru शोध व्हॉल्यूम दाखवत नाही.",
+ "password": "पासवर्ड",
+ "sign_in": "लॉग इन",
+ "sign_up": "नोंदणी",
+ "account": "खाते",
+ "plan": "योजना",
+ "subscription": "सदस्यता",
+ "dashboard": "डॅशबोर्ड",
+ "time_zone": "टाइम झोन"
 }
